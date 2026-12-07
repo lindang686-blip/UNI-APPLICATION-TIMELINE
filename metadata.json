@@ -1,0 +1,8 @@
+{
+  "name": "申历 AdmitLedger — 留学申请材料核验与截止倒计时",
+  "description": "留学申请材料逐项检查、PS/CV/成绩单交互式交叉对照、全球院校项目实时检索与截止日期倒计时工作台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
